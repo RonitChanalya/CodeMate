@@ -1,0 +1,328 @@
+.main {
+    flex: 1;
+    min-height: 100vh;
+    padding-bottom: 15vh;
+    position: relative;
+}
+
+.main {
+    flex: 1;
+    min-height: 100vh;
+    padding-bottom: 15vh;
+    position: relative;
+}
+
+.main .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 22px;
+    padding: 20px;
+    color: #585858;
+}
+
+.main .nav img {
+    width: 40px;
+    border-radius: 50%;
+}
+
+.main .main-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.main .greet {
+    margin: 50px 0px;
+    font-size: 56px;
+    color: #c4c7c5;
+    font-weight: 500;
+    padding: 20px;
+}
+
+.main .greet span {
+    background: -webkit-linear-gradient(16deg, #4b90ff, #ff5546);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.main .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.main .card {
+    height: 200px;
+    padding: 15px;
+    background-color: #f0f4f9;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+}
+
+.main .card img {
+    width: 35px;
+    padding: 5px;
+    position: absolute;
+    background-color: white;
+    border-radius: 20px;
+    bottom: 10px; 
+    right: 10px;
+}
+
+.main .card p {
+    color: #585858;
+    font-size: 17px;
+}
+
+.main .card:hover {
+    background-color: #dfe4ea;
+}
+
+.main .main-bottom {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    max-width: 900px;
+    padding: 0px 20px;
+    margin: auto;
+}
+
+.search-box {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     gap: 20px;
+     background-color: #f0f4f9;
+     padding: 10px 20px;
+     border-radius: 50px;
+}
+
+.search-box img {
+    width: 24px;
+    cursor: pointer;
+}
+
+.search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 8px;
+    font-size: 18px;
+}
+
+.search-box div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.main .bottom-info {
+    font-size: 13px;
+    margin: 15px auto;
+    text-align: center;
+    font-weight: 300;
+}
+
+/* Here */
+
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  max-height: 65vh;
+  overflow-y: auto;
+}
+
+.chat-bubble {
+  padding: 10px 15px;
+  border-radius: 10px;
+  max-width: 75%;
+  white-space: pre-wrap;
+}
+
+.chat-bubble.user {
+  align-self: flex-end;
+  background-color: #0078ff;
+  color: white;
+}
+
+.chat-bubble.ai {
+  align-self: flex-start;
+  background-color: #e3e3e3;
+  color: black;
+}
+
+/* Here 2 */
+
+.chat-bubble {
+  background: #1e1e1e;
+  color: #f0f0f0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  max-width: 80%;
+  margin-bottom: 8px;
+  white-space: pre-wrap;
+}
+
+.chat-bubble.user {
+  background: #0078ff;
+  align-self: flex-end;
+  color: white;
+}
+
+.chat-bubble.ai {
+  align-self: flex-start;
+}
+
+.chat-response {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 20px;
+  overflow-y: auto;
+  max-height: 550px;
+}
+.chat-response {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 8px;
+}
+
+/* here 3 */
+
+/* ☀️ Light Mode CodeMate Theme */
+
+/* Code blocks — subtle gray background, clear readable text */
+.code-block {
+  background: #f5f7fa;
+  color: #1e1e1e;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  overflow-x: auto;
+  font-family: "Fira Code", "Consolas", monospace;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Inline code — light background, monospaced feel */
+.inline-code {
+  background: #e9ecf2;
+  color: #1f2937;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-family: "Fira Code", monospace;
+  font-size: 0.9rem;
+}
+
+/* AI message bubble */
+.chat-bubble.ai {
+  background: #f9fafb;
+  color: #1f2937;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px 16px;
+  animation: fadeIn 0.25s ease-in;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* User message bubble */
+.chat-bubble.user {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  border-radius: 10px;
+  padding: 10px 14px;
+  animation: fadeIn 0.25s ease-in;
+  align-self: flex-end;
+  box-shadow: 0 2px 4px rgba(37, 99, 235, 0.3);
+}
+
+/* Emphasis colors for markdown text */
+.chat-bubble.ai strong {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.chat-bubble.ai ul {
+  margin-left: 20px;
+  list-style-type: disc;
+}
+
+.chat-bubble.ai li {
+  margin-bottom: 4px;
+  line-height: 1.6;
+}
+
+.chat-bubble.ai p {
+  margin-bottom: 8px;
+  line-height: 1.6;
+  color: #1f2937;
+}
+
+/* Scrollbars inside code blocks */
+.code-block::-webkit-scrollbar {
+  height: 6px;
+}
+.code-block::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 6px;
+}
+.code-block::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* inline code */
+.inline-code {
+  background: #e9ecf2;
+  color: #111827; /* dark text */
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-family: "Fira Code", monospace;
+  font-size: 0.9rem;
+}
+
+/* tweak the pre/div that Prism generates (optional) */
+.chat-bubble.ai .react-syntax-highlighter {
+  border-radius: 10px;
+  overflow: auto;
+}
+
+/* small responsive behavior */
+.chat-bubble.ai pre {
+  margin: 0;
+  background: transparent !important; /* Prism customStyle controls background */
+}
+
+/* ensure code font looks good */
+.react-syntax-highlighter { font-family: "Fira Code", "Consolas", monospace; }
+
+/* keep chat bubble spacing comfortable */
+.chat-bubble.ai .react-syntax-highlighter code {
+  line-height: 1.5;
+}
+
+/* if you want line numbers later, style them lightly */
+.rsh-line-number {
+  color: #9ca3af;
+  padding-right: 12px;
+}
